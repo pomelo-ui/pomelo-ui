@@ -1,40 +1,40 @@
 [submodule "iced"]
 	path = ui-framework/iced
-	url = git@github.com:pomelos-on-sale/iced.git
+	url = git@github.com:pomelo-ui/iced.git
 	branch = pomelo/esp32s3
 [submodule "iced-pomelo-gfx"]
 	path = ui-framework/iced-pomelo-gfx
-	url = git@github.com:pomelos-on-sale/iced-pomelo-gfx.git
+	url = git@github.com:pomelo-ui/iced-pomelo-gfx.git
 	branch = main
 [submodule "iced-pomelo-winit"]
 	path = ui-framework/iced-pomelo-winit
-	url = git@github.com:pomelos-on-sale/iced-pomelo-winit.git
+	url = git@github.com:pomelo-ui/iced-pomelo-winit.git
 	branch = main
 [submodule "pomelo-apps"]
 	path = pomelo-apps
-	url = git@github.com:pomelos-on-sale/pomelo-apps.git
+	url = git@github.com:pomelo-ui/pomelo-apps.git
 	branch = main
 [submodule "pomelo-font"]
 	path = ui-framework/pomelo-font
-	url = git@github.com:pomelos-on-sale/pomelo-font.git
+	url = git@github.com:pomelo-ui/pomelo-font.git
 	branch = main
 [submodule "pomelo-gfx"]
 	path = ui-framework/pomelo-gfx
-	url = git@github.com:pomelos-on-sale/pomelo-gfx.git
+	url = git@github.com:pomelo-ui/pomelo-gfx.git
 	branch = main
 [submodule "pomelo-hal"]
 	path = pomelo-hal
-	url = git@github.com:pomelos-on-sale/pomelo-hal.git
+	url = git@github.com:pomelo-ui/pomelo-hal.git
 	branch = main
 [submodule "pomelo-material-symbols"]
 	path = ui-framework/pomelo-material-symbols
-	url = git@github.com:pomelos-on-sale/pomelo-material-symbols.git
+	url = git@github.com:pomelo-ui/pomelo-material-symbols.git
 	branch = main
 [submodule "pomelo-widgets"]
 	path = pomelo-widgets
-	url = git@github.com:pomelos-on-sale/pomelo-widgets.git
+	url = git@github.com:pomelo-ui/pomelo-widgets.git
 	branch = main
 [submodule "pomelo-firmware"]
 	path = pomelo-firmware
-	url = git@github.com:pomelos-on-sale/pomelo-firmware.git
+	url = git@github.com:pomelo-ui/pomelo-firmware.git
 	branch = main
